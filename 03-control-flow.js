@@ -80,8 +80,7 @@ const admin = null;
 // OR: use default value
 const userName = admin?.name || user.name || "Anonymous";
 console.log("User name:", userName);
-// ?. คือการใช ้Optional Chaining - เป็นวิธีที่ปลอดภัยในการเข ้าถึง properties ของ object ที่อาจ
-เป็น null หรือ undefined
+// ?. คือการใช ้Optional Chaining - เป็นวิธีที่ปลอดภัยในการเข ้าถึง properties ของ object ที่อาจเป็น null หรือ undefined
 // admin?.name ก็คือ ถ ้า admin มีค่า ให้เข ้าถึง .name ไม่เชนนั้นให ้คืนค่า ่ undefined
 // 1. admin?.name
 // - admin คือ null ❌
